@@ -39,3 +39,17 @@ ul h2 {
   border-radius: 16px;
   background-color: #e6e8eb;
 }
+.line {
+  position: relative;
+  padding-block: 10px;
+  &::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 4px;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+  }
+}
