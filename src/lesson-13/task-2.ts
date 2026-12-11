@@ -27,5 +27,6 @@ if (confirm("Почати тестування?")) {
   }
 
   runExercise();
-  setInterval(() => runExercise(), 10000);
+  let intervalId = setInterval(() => runExercise(), 10000);
+  setTimeout(() => clearInterval(intervalId), 50000);
 }

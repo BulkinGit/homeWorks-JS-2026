@@ -4,6 +4,6 @@ if (confirm("Почати тестування?")) {
         window.location.href = "https://www.ukr.net/";
     }
     else {
-        const timerId = setTimeout(() => (window.location.href = "https://www.ukr.net/"), 20000);
+        setTimeout(() => (window.location.href = "https://www.ukr.net/"), 20000);
     }
 }
